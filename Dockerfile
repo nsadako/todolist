@@ -8,7 +8,7 @@ COPY .   .
 RUN apt-get install maven -y
 RUN mvn clean install
 
-FROM openjdk:jdk21-jdk
+FROM eclipse-temurin:21-jdk
 
 EXPOSE 8080
 
